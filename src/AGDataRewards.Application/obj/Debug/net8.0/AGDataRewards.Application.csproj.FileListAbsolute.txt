@@ -1,0 +1,15 @@
+C:\Ajinkya\Personal\Claude\src\AGDataRewards.Application\obj\Debug\net8.0\AGDataRewards.Application.csproj.AssemblyReference.cache
+C:\Ajinkya\Personal\Claude\src\AGDataRewards.Application\obj\Debug\net8.0\AGDataRewards.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Ajinkya\Personal\Claude\src\AGDataRewards.Application\obj\Debug\net8.0\AGDataRewards.Application.AssemblyInfoInputs.cache
+C:\Ajinkya\Personal\Claude\src\AGDataRewards.Application\obj\Debug\net8.0\AGDataRewards.Application.AssemblyInfo.cs
+C:\Ajinkya\Personal\Claude\src\AGDataRewards.Application\obj\Debug\net8.0\AGDataRewards.Application.csproj.CoreCompileInputs.cache
+C:\Ajinkya\Personal\Claude\src\AGDataRewards.Application\bin\Debug\net8.0\AGDataRewards.Application.deps.json
+C:\Ajinkya\Personal\Claude\src\AGDataRewards.Application\bin\Debug\net8.0\AGDataRewards.Application.dll
+C:\Ajinkya\Personal\Claude\src\AGDataRewards.Application\bin\Debug\net8.0\AGDataRewards.Application.pdb
+C:\Ajinkya\Personal\Claude\src\AGDataRewards.Application\bin\Debug\net8.0\AGDataRewards.Domain.dll
+C:\Ajinkya\Personal\Claude\src\AGDataRewards.Application\bin\Debug\net8.0\AGDataRewards.Domain.pdb
+C:\Ajinkya\Personal\Claude\src\AGDataRewards.Application\obj\Debug\net8.0\AGDataRe.D03F8CE1.Up2Date
+C:\Ajinkya\Personal\Claude\src\AGDataRewards.Application\obj\Debug\net8.0\AGDataRewards.Application.dll
+C:\Ajinkya\Personal\Claude\src\AGDataRewards.Application\obj\Debug\net8.0\refint\AGDataRewards.Application.dll
+C:\Ajinkya\Personal\Claude\src\AGDataRewards.Application\obj\Debug\net8.0\AGDataRewards.Application.pdb
+C:\Ajinkya\Personal\Claude\src\AGDataRewards.Application\obj\Debug\net8.0\ref\AGDataRewards.Application.dll

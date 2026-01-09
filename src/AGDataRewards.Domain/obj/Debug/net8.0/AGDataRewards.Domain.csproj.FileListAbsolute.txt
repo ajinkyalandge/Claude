@@ -1,0 +1,11 @@
+C:\Ajinkya\Personal\Claude\src\AGDataRewards.Domain\bin\Debug\net8.0\AGDataRewards.Domain.deps.json
+C:\Ajinkya\Personal\Claude\src\AGDataRewards.Domain\bin\Debug\net8.0\AGDataRewards.Domain.dll
+C:\Ajinkya\Personal\Claude\src\AGDataRewards.Domain\bin\Debug\net8.0\AGDataRewards.Domain.pdb
+C:\Ajinkya\Personal\Claude\src\AGDataRewards.Domain\obj\Debug\net8.0\AGDataRewards.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Ajinkya\Personal\Claude\src\AGDataRewards.Domain\obj\Debug\net8.0\AGDataRewards.Domain.AssemblyInfoInputs.cache
+C:\Ajinkya\Personal\Claude\src\AGDataRewards.Domain\obj\Debug\net8.0\AGDataRewards.Domain.AssemblyInfo.cs
+C:\Ajinkya\Personal\Claude\src\AGDataRewards.Domain\obj\Debug\net8.0\AGDataRewards.Domain.csproj.CoreCompileInputs.cache
+C:\Ajinkya\Personal\Claude\src\AGDataRewards.Domain\obj\Debug\net8.0\AGDataRewards.Domain.dll
+C:\Ajinkya\Personal\Claude\src\AGDataRewards.Domain\obj\Debug\net8.0\refint\AGDataRewards.Domain.dll
+C:\Ajinkya\Personal\Claude\src\AGDataRewards.Domain\obj\Debug\net8.0\AGDataRewards.Domain.pdb
+C:\Ajinkya\Personal\Claude\src\AGDataRewards.Domain\obj\Debug\net8.0\ref\AGDataRewards.Domain.dll
